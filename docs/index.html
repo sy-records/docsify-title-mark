@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>docsify-title-mark</title>
+    <link
+      rel="stylesheet"
+      href="//cdn.jsdelivr.net/gh/sy-records/docsify-nightly@develop/dist/themes/core.min.css"
+    />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script>
+      window.$docsify = {
+        name: 'Title Mark',
+        repo: 'sy-records/docsify-title-mark',
+        titleMark: {
+          marks: {
+            '#configured-heading': {
+              content: 'configured',
+              hoverContent: 'Added from $docsify.titleMark.marks',
+              variant: 'success',
+            },
+            'configured-heading': {
+              content: 'configured',
+              hoverContent: 'Added from $docsify.titleMark.marks',
+              variant: 'success',
+            },
+            '#heading-text-match': {
+              content: 'text match',
+              hoverContent: 'Matched by heading id in docs/index.html',
+              variant: 'info',
+            },
+            '#release-notes': {
+              content: 'stable',
+              hoverContent: 'This mark is configured outside Markdown',
+              variant: 'success',
+            },
+            '#custom-class': {
+              content: 'custom',
+              hoverContent: 'Use className with your own CSS',
+              className: 'docsify-title-mark-demo',
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .docsify-title-mark.docsify-title-mark-demo {
+        background: #fef3c7;
+        color: #92400e;
+        border: 1px solid #f59e0b;
+      }
+
+      .docsify-title-mark.docsify-title-mark-demo:hover,
+      .docsify-title-mark.docsify-title-mark-demo:focus {
+        background: #92400e;
+        color: #fff;
+        border-color: #92400e;
+      }
+    </style>
+    <script src="//cdn.jsdelivr.net/gh/sy-records/docsify-nightly@develop/dist/docsify.min.js"></script>
+    <script src="//cdn.jsdelivr.net/npm/@sy-records/docsify-title-mark@1/dist/index.min.js"></script>
+    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6283374584269480" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+{
+  "name": "@sy-records/docsify-title-mark",
+  "version": "1.0.0",
+  "description": "A docsify plugin that adds flexible, hoverable marks to headings.",
+  "keywords": [
+    "docsify",
+    "docsify-plugin",
+    "heading",
+    "title-mark"
+  ],
+  "homepage": "https://github.com/sy-records/docsify-title-mark#readme",
+  "bugs": {
+    "url": "https://github.com/sy-records/docsify-title-mark/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sy-records/docsify-title-mark.git"
+  },
+  "license": "MIT",
+  "author": "sy-records",
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "node build/build.js",
+    "test": "node --test",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "terser": "^5.43.1"
+  },
+  "peerDependencies": {
+    "docsify": ">=4"
+  },
+  "peerDependenciesMeta": {
+    "docsify": {
+      "optional": true
+    }
+  }
+}
